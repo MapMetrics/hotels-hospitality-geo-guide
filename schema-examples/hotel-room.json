@@ -1,0 +1,251 @@
+{
+  "@context": "https://schema.org",
+  "@type": "HotelRoom",
+  "name": "Deluxe Double Room with Canal View",
+  "url": "https://www.pulitzer.nl/rooms/deluxe-canal",
+  "description": "Luxurious 45-50 square meter room featuring floor-to-ceiling windows with stunning views of the Prinsengracht canal. Spacious layout with sitting area, king-size bed, marble-appointed bathroom, and private balcony overlooking Amsterdam's most prestigious waterway. Elegant period furnishings combined with modern amenities create the perfect balance of historic charm and contemporary comfort.",
+  "image": [
+    "https://example.com/images/deluxe-canal-room-1.jpg",
+    "https://example.com/images/deluxe-canal-room-2.jpg",
+    "https://example.com/images/deluxe-canal-room-3.jpg",
+    "https://example.com/images/deluxe-canal-room-balcony.jpg"
+  ],
+  "floorSize": {
+    "@type": "QuantitativeValue",
+    "value": 48,
+    "unitCode": "MTK"
+  },
+  "bed": [
+    {
+      "@type": "BedDetails",
+      "name": "King-size bed",
+      "numberOfBeds": 1
+    }
+  ],
+  "occupancy": {
+    "@type": "QuantitativeValue",
+    "minValue": 1,
+    "maxValue": 2
+  },
+  "amenityFeature": [
+    {
+      "@type": "Text",
+      "name": "Private Balcony"
+    },
+    {
+      "@type": "Text",
+      "name": "Canal View"
+    },
+    {
+      "@type": "Text",
+      "name": "Air Conditioning"
+    },
+    {
+      "@type": "Text",
+      "name": "Free High-Speed WiFi"
+    },
+    {
+      "@type": "Text",
+      "name": "Flat-Screen TV with Cable"
+    },
+    {
+      "@type": "Text",
+      "name": "Minibar"
+    },
+    {
+      "@type": "Text",
+      "name": "In-Room Safe"
+    },
+    {
+      "@type": "Text",
+      "name": "Work Desk"
+    },
+    {
+      "@type": "Text",
+      "name": "Direct Phone Line"
+    },
+    {
+      "@type": "Text",
+      "name": "Rainfall Shower"
+    },
+    {
+      "@type": "Text",
+      "name": "Marble Bathroom"
+    },
+    {
+      "@type": "Text",
+      "name": "Premium Toiletries"
+    },
+    {
+      "@type": "Text",
+      "name": "Bathrobes and Slippers"
+    },
+    {
+      "@type": "Text",
+      "name": "Hairdryer"
+    },
+    {
+      "@type": "Text",
+      "name": "Soaking Tub"
+    },
+    {
+      "@type": "Text",
+      "name": "Double Sink"
+    },
+    {
+      "@type": "Text",
+      "name": "Heating System"
+    },
+    {
+      "@type": "Text",
+      "name": "Soundproofed Windows"
+    },
+    {
+      "@type": "Text",
+      "name": "Daily Housekeeping"
+    },
+    {
+      "@type": "Text",
+      "name": "24-Hour Room Service"
+    }
+  ],
+  "offers": {
+    "@type": "Offer",
+    "url": "https://www.pulitzer.nl/book-deluxe-canal",
+    "priceCurrency": "EUR",
+    "price": "420",
+    "pricingStrategy": "Standard pricing, seasonal variations apply",
+    "availability": "https://www.pulitzer.nl/check-availability",
+    "availabilityStarts": "2024-01-01T00:00:00",
+    "availabilityEnds": "2024-12-31T23:59:59",
+    "validFrom": "2024-01-01T00:00:00"
+  },
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": 4.8,
+    "reviewCount": 543,
+    "bestRating": 5,
+    "worstRating": 1
+  },
+  "review": [
+    {
+      "@type": "Review",
+      "author": {
+        "@type": "Person",
+        "name": "Maria G."
+      },
+      "datePublished": "2024-03-10",
+      "description": "The view from the balcony is absolutely spectacular. Waking up to see the canal lined with historic buildings is magical. The room is spacious, immaculately clean, and the bed is incredibly comfortable with premium linens. The marble bathroom is luxurious. Highly recommended for anyone wanting a romantic Amsterdam experience.",
+      "reviewRating": {
+        "@type": "Rating",
+        "ratingValue": 5,
+        "bestRating": 5,
+        "worstRating": 1
+      }
+    },
+    {
+      "@type": "Review",
+      "author": {
+        "@type": "Person",
+        "name": "Robert T."
+      },
+      "datePublished": "2024-02-28",
+      "description": "This is a beautiful room with excellent amenities. The view is worth the premium. Only minor issue was street noise from the canal in the evening, but the building is from the 17th century so soundproofing is limited. The staff was very accommodating. Worth every euro for the experience.",
+      "reviewRating": {
+        "@type": "Rating",
+        "ratingValue": 4,
+        "bestRating": 5,
+        "worstRating": 1
+      }
+    },
+    {
+      "@type": "Review",
+      "author": {
+        "@type": "Person",
+        "name": "Elena D."
+      },
+      "datePublished": "2024-02-15",
+      "description": "Perfect room for our anniversary. The balcony provides the most romantic setting imaginable. Every detail is thoughtfully designed. The room service was prompt and the bathrobes are so comfortable. A truly special place.",
+      "reviewRating": {
+        "@type": "Rating",
+        "ratingValue": 5,
+        "bestRating": 5,
+        "worstRating": 1
+      }
+    }
+  ],
+  "isPartOf": {
+    "@type": "Hotel",
+    "name": "The Pulitzer Amsterdam",
+    "url": "https://www.pulitzer.nl"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "View Type",
+      "value": "Prinsengracht Canal View"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Floor Level",
+      "value": "Various floors available (1st through 5th floor options)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Bed Type",
+      "value": "King-size bed with premium Egyptian cotton sheets (1000+ thread count)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Bathroom Type",
+      "value": "Marble-appointed with soaking tub and separate rainfall shower"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Noise Level",
+      "value": "Moderate - canal-side rooms may have some street noise from boats and pedestrians"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Room Layout",
+      "value": "Bedroom with sitting area and separate balcony"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Check-In Time",
+      "value": "3:00 PM"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Check-Out Time",
+      "value": "11:00 AM"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Late Checkout",
+      "value": "Available for additional fee (subject to availability)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Natural Light",
+      "value": "Excellent - floor-to-ceiling windows with natural light throughout the day"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Suitable For",
+      "value": "Romantic getaways, anniversary celebrations, honeymooners, discerning travelers"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Special Features",
+      "value": "Private balcony, sitting area, premium toiletries, bathrobes, slippers"
+    }
+  ],
+  "petsAllowed": true,
+  "nonSmokingPreferred": true,
+  "member": {
+    "@type": "ProgramMembership",
+    "membershipNumber": "Eligible for hotel loyalty program benefits",
+    "programName": "The Leading Hotels Preferred program"
+  }
+}

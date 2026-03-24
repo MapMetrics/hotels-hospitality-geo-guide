@@ -1,0 +1,463 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Hotel",
+  "name": "The Pulitzer Amsterdam",
+  "url": "https://www.pulitzer.nl",
+  "telephone": "+31 20 523 5235",
+  "email": "reservations@pulitzer.nl",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Prinsengracht 315-331",
+    "addressLocality": "Amsterdam",
+    "addressRegion": "North Holland",
+    "postalCode": "1016 GZ",
+    "addressCountry": "NL"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 52.37847,
+    "longitude": 4.88458
+  },
+  "description": "Iconic luxury 5-star hotel spanning 25 interconnected 17th-century palace buildings on Amsterdam's most prestigious Prinsengracht canal. 226 beautifully appointed rooms featuring high ceilings, floor-to-ceiling windows with canal views, period furnishings, and marble bathrooms. World-class amenities include a Michelin-recommended restaurant, sophisticated bar and lounge, spa with sauna and steam room, state-of-the-art fitness center, and rooftop terrace with panoramic views. Walking distance to Anne Frank House (300 meters), Jordaan neighborhood galleries, and Westermarkt historic church. Tram lines 13 and 14 provide direct access to Amsterdam Central Station in 8 minutes. Perfect for romantic getaways, anniversary celebrations, and luxury travelers seeking authentic Amsterdam charm.",
+  "image": [
+    "https://example.com/images/pulitzer-exterior.jpg",
+    "https://example.com/images/pulitzer-canal-view.jpg",
+    "https://example.com/images/pulitzer-room.jpg",
+    "https://example.com/images/pulitzer-restaurant.jpg",
+    "https://example.com/images/pulitzer-spa.jpg"
+  ],
+  "priceRange": "EUR280-600",
+  "starRating": {
+    "@type": "Rating",
+    "ratingValue": 5,
+    "bestRating": 5,
+    "worstRating": 1
+  },
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": 4.7,
+    "reviewCount": 1847,
+    "bestRating": 5,
+    "worstRating": 1
+  },
+  "review": [
+    {
+      "@type": "Review",
+      "author": {
+        "@type": "Person",
+        "name": "Sarah M."
+      },
+      "datePublished": "2024-03-15",
+      "description": "Absolutely exceptional. The canal view from our balcony was breathtaking. The attention to detail is remarkable - everything from the thread count on the linens to the quality of the toiletries showed they care. Staff went above and beyond to celebrate our anniversary. The restaurant is world-class. Worth every euro.",
+      "reviewRating": {
+        "@type": "Rating",
+        "ratingValue": 5,
+        "bestRating": 5,
+        "worstRating": 1
+      }
+    },
+    {
+      "@type": "Review",
+      "author": {
+        "@type": "Person",
+        "name": "Hans K."
+      },
+      "datePublished": "2024-03-10",
+      "description": "Perfect location for exploring Amsterdam. The palace setting is unique and charming. Rooms are spacious and incredibly clean. Breakfast was excellent with both hot and cold options. Staff spoke perfect English and were very helpful with recommendations.",
+      "reviewRating": {
+        "@type": "Rating",
+        "ratingValue": 5,
+        "bestRating": 5,
+        "worstRating": 1
+      }
+    },
+    {
+      "@type": "Review",
+      "author": {
+        "@type": "Person",
+        "name": "Anna L."
+      },
+      "datePublished": "2024-02-28",
+      "description": "Wonderful experience. The hotel is very romantic with the canal setting. Rooms are beautifully decorated with character. The spa was relaxing. Only minor point - street noise from the canal on lower floors, but that's Amsterdam. Would definitely return.",
+      "reviewRating": {
+        "@type": "Rating",
+        "ratingValue": 4,
+        "bestRating": 5,
+        "worstRating": 1
+      }
+    }
+  ],
+  "checkinTime": "15:00",
+  "checkoutTime": "11:00",
+  "amenityFeature": [
+    {"@type": "Text", "name": "Free WiFi"},
+    {"@type": "Text", "name": "Swimming Pool"},
+    {"@type": "Text", "name": "Spa"},
+    {"@type": "Text", "name": "Restaurant"},
+    {"@type": "Text", "name": "Bar and Lounge"},
+    {"@type": "Text", "name": "Fitness Center"},
+    {"@type": "Text", "name": "Room Service"},
+    {"@type": "Text", "name": "Sauna"},
+    {"@type": "Text", "name": "Steam Room"},
+    {"@type": "Text", "name": "Business Center"},
+    {"@type": "Text", "name": "Concierge Service"},
+    {"@type": "Text", "name": "Valet Parking"}
+  ],
+  "petsAllowed": true,
+  "offers": {
+    "@type": "Offer",
+    "url": "https://www.pulitzer.nl/book",
+    "priceCurrency": "EUR",
+    "price": "350",
+    "availability": "https://www.pulitzer.nl/availability"
+  },
+  "containsPlace": [
+    {
+      "@type": "HotelRoom",
+      "name": "Superior Room",
+      "description": "Comfortable 35-40 sqm room with modern amenities and classic Amsterdam decor. Queen or Twin beds available. Views of the street or inner courtyard.",
+      "image": "https://example.com/images/superior-room.jpg",
+      "bed": [
+        {
+          "@type": "BedDetails",
+          "name": "Queen Size",
+          "numberOfBeds": 1
+        }
+      ],
+      "occupancy": {
+        "@type": "QuantitativeValue",
+        "minValue": 1,
+        "maxValue": 2
+      },
+      "floorSize": {
+        "@type": "QuantitativeValue",
+        "value": 38,
+        "unitCode": "MTK"
+      },
+      "amenityFeature": [
+        {"@type": "Text", "name": "Free WiFi"},
+        {"@type": "Text", "name": "Air Conditioning"},
+        {"@type": "Text", "name": "Rainfall Shower"},
+        {"@type": "Text", "name": "Marble Bathroom"},
+        {"@type": "Text", "name": "Minibar"},
+        {"@type": "Text", "name": "Safe"},
+        {"@type": "Text", "name": "TV"}
+      ],
+      "offers": {
+        "@type": "Offer",
+        "priceCurrency": "EUR",
+        "price": "280",
+        "availability": "https://www.pulitzer.nl/book"
+      }
+    },
+    {
+      "@type": "HotelRoom",
+      "name": "Deluxe Room with Canal View",
+      "description": "Luxurious 45-50 sqm room with floor-to-ceiling windows overlooking the Prinsengracht canal. King-size bed, elegant period furnishings, and marble bathroom with rainfall shower. Private balcony with canal views. Perfect for romantic getaways.",
+      "image": "https://example.com/images/deluxe-canal-room.jpg",
+      "bed": [
+        {
+          "@type": "BedDetails",
+          "name": "King Size",
+          "numberOfBeds": 1
+        }
+      ],
+      "occupancy": {
+        "@type": "QuantitativeValue",
+        "minValue": 1,
+        "maxValue": 2
+      },
+      "floorSize": {
+        "@type": "QuantitativeValue",
+        "value": 48,
+        "unitCode": "MTK"
+      },
+      "amenityFeature": [
+        {"@type": "Text", "name": "Private Balcony"},
+        {"@type": "Text", "name": "Canal View"},
+        {"@type": "Text", "name": "Free WiFi"},
+        {"@type": "Text", "name": "Air Conditioning"},
+        {"@type": "Text", "name": "Rainfall Shower"},
+        {"@type": "Text", "name": "Marble Bathroom"},
+        {"@type": "Text", "name": "Minibar"},
+        {"@type": "Text", "name": "Safe"},
+        {"@type": "Text", "name": "Bathrobe and Slippers"},
+        {"@type": "Text", "name": "Premium Toiletries"}
+      ],
+      "offers": {
+        "@type": "Offer",
+        "priceCurrency": "EUR",
+        "price": "420",
+        "availability": "https://www.pulitzer.nl/book"
+      }
+    },
+    {
+      "@type": "HotelRoom",
+      "name": "Suite",
+      "description": "Spacious 70-85 sqm suite with separate living room and bedroom. Floor-to-ceiling windows with canal or city views. King-size bed, luxury furnishings, and full spa-like bathroom with soaking tub and separate shower. Private balcony. Ideal for extended stays and special occasions.",
+      "image": "https://example.com/images/suite.jpg",
+      "bed": [
+        {
+          "@type": "BedDetails",
+          "name": "King Size",
+          "numberOfBeds": 1
+        }
+      ],
+      "occupancy": {
+        "@type": "QuantitativeValue",
+        "minValue": 1,
+        "maxValue": 2
+      },
+      "floorSize": {
+        "@type": "QuantitativeValue",
+        "value": 78,
+        "unitCode": "MTK"
+      },
+      "amenityFeature": [
+        {"@type": "Text", "name": "Private Balcony"},
+        {"@type": "Text", "name": "Separate Living Room"},
+        {"@type": "Text", "name": "Canal View"},
+        {"@type": "Text", "name": "Free WiFi"},
+        {"@type": "Text", "name": "Air Conditioning"},
+        {"@type": "Text", "name": "Rainfall Shower"},
+        {"@type": "Text", "name": "Soaking Tub"},
+        {"@type": "Text", "name": "Marble Bathroom"},
+        {"@type": "Text", "name": "Minibar"},
+        {"@type": "Text", "name": "Safe"},
+        {"@type": "Text", "name": "Premium Toiletries"}
+      ],
+      "offers": {
+        "@type": "Offer",
+        "priceCurrency": "EUR",
+        "price": "600",
+        "availability": "https://www.pulitzer.nl/book"
+      }
+    },
+    {
+      "@type": "HotelRoom",
+      "name": "Family Room",
+      "description": "60 sqm family-friendly room with interconnecting doors to a second bedroom. Perfect for families with children. Includes pull-out bed or sofa bed option. Multiple windows with courtyard views. Equipped with kids amenities.",
+      "image": "https://example.com/images/family-room.jpg",
+      "bed": [
+        {
+          "@type": "BedDetails",
+          "name": "Queen Size",
+          "numberOfBeds": 1
+        },
+        {
+          "@type": "BedDetails",
+          "name": "Twin",
+          "numberOfBeds": 2
+        }
+      ],
+      "occupancy": {
+        "@type": "QuantitativeValue",
+        "minValue": 2,
+        "maxValue": 4
+      },
+      "floorSize": {
+        "@type": "QuantitativeValue",
+        "value": 60,
+        "unitCode": "MTK"
+      },
+      "amenityFeature": [
+        {"@type": "Text", "name": "Interconnecting Doors"},
+        {"@type": "Text", "name": "Kids Beds Available"},
+        {"@type": "Text", "name": "Crib Available"},
+        {"@type": "Text", "name": "Free WiFi"},
+        {"@type": "Text", "name": "Air Conditioning"},
+        {"@type": "Text", "name": "Bathroom"},
+        {"@type": "Text", "name": "Minibar"},
+        {"@type": "Text", "name": "Safe"}
+      ],
+      "offers": {
+        "@type": "Offer",
+        "priceCurrency": "EUR",
+        "price": "380",
+        "availability": "https://www.pulitzer.nl/book"
+      }
+    }
+  ],
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Nearest Museum",
+      "value": "Anne Frank House, 300 meters (4 minutes walking)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Nearest Museum 2",
+      "value": "Jordaan Neighborhood Galleries, 150 meters (2 minutes walking)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Nearest Restaurant",
+      "value": "Michelin-starred restaurant on-site at hotel"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Nearby Dining",
+      "value": "Greetje (Dutch), 400 meters (5 minutes walking)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Historic Landmark",
+      "value": "Westermarkt Church, 150 meters (2 minutes walking)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Nearest Park",
+      "value": "Vondelpark, 1.2 km (15 minutes walking)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Nearest Market",
+      "value": "Albert Cuyp Market, 900 meters (12 minutes walking)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Nearest Shopping",
+      "value": "Negen Straatjes (Nine Little Streets - boutique shops), 200 meters (3 minutes walking)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Nearby Nightlife",
+      "value": "Jordaan Bars and Brown Cafes, 50-200 meters walking distance"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Nearest Public Transport",
+      "value": "Westermarkt Tram Stop (lines 13, 14), 150 meters (2 minutes walking)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Nearest Train Station",
+      "value": "Amsterdam Central Station, 1.5 km (8 minutes by tram or 20 minutes walking)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Nearest Airport",
+      "value": "Amsterdam Airport Schiphol, 9 km (20 minutes by express train, 45 minutes by airport bus)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Beach Access",
+      "value": "Zandvoort Beach, 13 km (30 minutes by direct train)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Walkability Score",
+      "value": "92/100 - Walker's Paradise. Most errands can be accomplished on foot."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Transit Score",
+      "value": "94/100 - Excellent Public Transportation. Convenient for most trips."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Nightlife Score",
+      "value": "85/100 - Very High. Lots of nearby bars, clubs, restaurants, music venues."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Family Score",
+      "value": "78/100 - Very Family Friendly. Parks, museums, playgrounds, family restaurants nearby."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Beach Proximity Score",
+      "value": "72/100 - Moderate. 13 km to nearest beach (30 minutes by train)."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Business District Distance",
+      "value": "Amsterdam Zuidas financial district, 4 km (15 minutes by metro)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Commute to Airport",
+      "value": "9 km - Express train 20 minutes from Amsterdam Central Station, airport bus 45 minutes"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Commute to City Center",
+      "value": "1.5 km - Walking distance (20 minutes) or tram (8 minutes)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Commute to Main Train Station",
+      "value": "1.5 km - Tram lines 13, 14 (8 minutes) or walking (20 minutes)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Commute to Convention Center",
+      "value": "Amsterdam RAI Exhibition Center, 2.8 km (12 minutes by tram or 35 minutes walking)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Number of Rooms",
+      "value": "226 rooms"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Property Type",
+      "value": "17th-century palace buildings (25 interconnected structures)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Restaurant Type",
+      "value": "Michelin-recommended fine dining"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Spa Services",
+      "value": "Sauna, steam room, massage, facial treatments, wellness consultations"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Fitness Facilities",
+      "value": "State-of-the-art fitness center, personal training available"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Business Facilities",
+      "value": "Business center, meeting rooms, conference facilities"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Accessibility",
+      "value": "Wheelchair accessible rooms, elevator, mobility assistance available"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Pet Policy",
+      "value": "Pets welcome, EUR 30 per night, pet bed and bowls provided"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Parking",
+      "value": "Valet parking available, EUR 35 per day (street parking limited in area)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "WiFi",
+      "value": "Free high-speed WiFi throughout property"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Room Service Hours",
+      "value": "24-hour room service available"
+    }
+  ],
+  "currenciesAccepted": ["EUR", "USD", "GBP"],
+  "paymentAccepted": ["Cash", "Credit Cards", "Debit Cards"],
+  "member": {
+    "@type": "OrganizationRole",
+    "roleName": "Hotel Member",
+    "memberOf": {
+      "@type": "Organization",
+      "name": "The Leading Hotels of the World"
+    }
+  }
+}

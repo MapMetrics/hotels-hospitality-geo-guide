@@ -1,0 +1,203 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "name": "Corporate Conference 2024 at The Pulitzer Amsterdam",
+  "description": "Premier business conference held at Amsterdam's most prestigious luxury hotel. Three-day conference featuring keynote speakers, breakout sessions, networking receptions, and gala dinner. Flexible meeting spaces with modern AV technology, high-speed WiFi, and catering services. Perfect for executive teams, industry leaders, and business professionals.",
+  "url": "https://www.pulitzer.nl/events/corporate-conference-2024",
+  "image": "https://example.com/images/conference-ballroom.jpg",
+  "eventStatus": "EventScheduled",
+  "eventAttendanceMode": "HybridEventAttendanceMode",
+  "startDate": "2024-06-15T08:00:00+02:00",
+  "endDate": "2024-06-17T18:00:00+02:00",
+  "organizer": {
+    "@type": "Organization",
+    "name": "The Pulitzer Amsterdam",
+    "url": "https://www.pulitzer.nl",
+    "email": "events@pulitzer.nl",
+    "telephone": "+31 20 523 5235"
+  },
+  "location": {
+    "@type": "Place",
+    "name": "The Pulitzer Amsterdam - Grand Ballroom",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Prinsengracht 315-331",
+      "addressLocality": "Amsterdam",
+      "addressRegion": "North Holland",
+      "postalCode": "1016 GZ",
+      "addressCountry": "NL"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 52.37847,
+      "longitude": 4.88458
+    }
+  },
+  "offers": {
+    "@type": "Offer",
+    "url": "https://www.pulitzer.nl/book-conference-package",
+    "priceCurrency": "EUR",
+    "price": "1450",
+    "description": "3-day conference package including accommodation, meals, and conference access",
+    "availability": "https://www.pulitzer.nl/conference-booking",
+    "validFrom": "2024-01-15T00:00:00",
+    "validThrough": "2024-05-30T23:59:59"
+  },
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": 4.6,
+    "reviewCount": 127,
+    "bestRating": 5,
+    "worstRating": 1
+  },
+  "inLanguage": ["en", "nl"],
+  "capacity": 450,
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Meeting Space",
+      "value": "Grand Ballroom (400 sqm), 8 breakout rooms (50-100 sqm each)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Seating Arrangements",
+      "value": "Banquet (350 guests), Theater (450 guests), Classroom (300 guests), Cocktail (500 guests)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "AV Technology",
+      "value": "4K projection, Dual screens, High-quality audio system, Streaming capability, Live recording setup"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "WiFi Capacity",
+      "value": "High-speed dedicated WiFi for 500+ concurrent users"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Catering Options",
+      "value": "Continental breakfast, lunch buffet, afternoon refreshments, gala dinner, cocktail reception"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Accommodation",
+      "value": "226 rooms available on-site, group rates available"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Parking",
+      "value": "Valet parking available (EUR 35 per day), nearby public parking"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Transport Access",
+      "value": "Amsterdam Central Station 1.5 km, Airport 9 km, excellent public transit access"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Nearby Attractions",
+      "value": "Anne Frank House (300m), Jordaan galleries (150m), Vondelpark (1.2km), Albert Cuyp Market (900m)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Evening Activities",
+      "value": "On-site restaurant, rooftop bar, Michelin-starred dining options, nearby nightlife"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Accessibility",
+      "value": "Wheelchair accessible ballrooms, accessible bathrooms, elevator access, mobility assistance available"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Registration Desk",
+      "value": "Located in Grand Lobby, open 7:00 AM - 7:00 PM during conference"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Event Concierge",
+      "value": "Dedicated event coordinator, 24-hour support during conference"
+    }
+  ],
+  "subEvent": [
+    {
+      "@type": "Event",
+      "name": "Opening Keynote: The Future of Digital Business",
+      "startDate": "2024-06-15T09:00:00+02:00",
+      "endDate": "2024-06-15T10:30:00+02:00",
+      "location": {
+        "@type": "Place",
+        "name": "Grand Ballroom"
+      },
+      "speaker": {
+        "@type": "Person",
+        "name": "Jane Anderson",
+        "affiliation": "Global Tech Innovations"
+      },
+      "audience": "All conference attendees"
+    },
+    {
+      "@type": "Event",
+      "name": "Breakout Session: AI in Enterprise Solutions",
+      "startDate": "2024-06-15T11:00:00+02:00",
+      "endDate": "2024-06-15T12:00:00+02:00",
+      "location": {
+        "@type": "Place",
+        "name": "Conference Room A"
+      }
+    },
+    {
+      "@type": "Event",
+      "name": "Networking Reception with Dutch Cheese and Wine",
+      "startDate": "2024-06-15T18:00:00+02:00",
+      "endDate": "2024-06-15T20:00:00+02:00",
+      "location": {
+        "@type": "Place",
+        "name": "Rooftop Terrace"
+      }
+    },
+    {
+      "@type": "Event",
+      "name": "Gala Dinner",
+      "startDate": "2024-06-16T19:00:00+02:00",
+      "endDate": "2024-06-16T23:00:00+02:00",
+      "location": {
+        "@type": "Place",
+        "name": "Restaurant Amsterdam"
+      }
+    }
+  ],
+  "isAccessibleForFree": false,
+  "review": [
+    {
+      "@type": "Review",
+      "author": {
+        "@type": "Person",
+        "name": "Michael B."
+      },
+      "datePublished": "2023-06-20",
+      "description": "Excellent conference experience. The hotel facilities are world-class. Meeting rooms were well-equipped with modern AV technology. Catering was exceptional. Location in the heart of Amsterdam made it easy for attendees. Staff was attentive and professional throughout.",
+      "reviewRating": {
+        "@type": "Rating",
+        "ratingValue": 5,
+        "bestRating": 5,
+        "worstRating": 1
+      }
+    },
+    {
+      "@type": "Review",
+      "author": {
+        "@type": "Person",
+        "name": "Sarah H."
+      },
+      "datePublished": "2023-06-18",
+      "description": "Great venue for a business event. The ballroom is impressive. WiFi was stable and fast. Comfortable rooms for delegates. The Michelin-starred restaurant made dinner memorable. I would recommend for future events.",
+      "reviewRating": {
+        "@type": "Rating",
+        "ratingValue": 4,
+        "bestRating": 5,
+        "worstRating": 1
+      }
+    }
+  ]
+}
